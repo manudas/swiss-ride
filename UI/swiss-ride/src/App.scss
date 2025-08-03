@@ -1,0 +1,48 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/lora/700.css';
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (orientation: landscape) {
+  body {
+      background-image: url('../public/images/swiss_drive_landscape.webp');
+  }
+}
+
+@media (orientation: portrait) {
+  body {
+    background-image: url('../public/images/swiss_drive_portrait.webp');
+  }
+}
+
+:root {
+  --font-base: 'Inter', sans-serif;
+  --font-heading: 'Lora', serif;
+
+  --color-primary: #c8102e;
+  --color-secondary: #1e1e1e;
+  --color-bg: #f5f5f5;
+  --color-text: #111;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-base);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
