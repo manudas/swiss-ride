@@ -15,13 +15,13 @@ body {
 
 @media (orientation: landscape) {
   body {
-      background-image: url('../public/images/swiss_drive_landscape.webp');
+      background-image: url('assets/images/swiss_drive_landscape.webp');
   }
 }
 
 @media (orientation: portrait) {
   body {
-    background-image: url('../public/images/swiss_drive_portrait.webp');
+    background-image: url('assets/images/swiss_drive_portrait.webp');
   }
 }
 

@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 type TranslucentBackgroundProps = {
   children?: React.ReactNode;
@@ -6,16 +6,16 @@ type TranslucentBackgroundProps = {
   blur?: number; // desenfoque opcional
   width?: string; // anchura opcional, 100% si no se proporciona
   height?: string; // altura opcional, 100% si no se proporciona
-  position?: 'relative' | 'fixed'
+  position?: "relative" | "fixed";
 };
 
 const TranslucentBackground: React.FC<TranslucentBackgroundProps> = ({
   children,
   opacity = 0.5,
   blur = 4,
-  width = '100%',
-  height = '100%',
-  position = 'fixed',
+  width = "100%",
+  height = "100%",
+  position = "fixed",
 }) => {
   return (
     <div
@@ -28,7 +28,7 @@ const TranslucentBackground: React.FC<TranslucentBackgroundProps> = ({
     >
       <div
         style={{
-          position: 'absolute',
+          position: "absolute",
           inset: 0,
           backgroundColor: `rgba(255, 255, 255, ${opacity})`,
           backdropFilter: `blur(${blur}px)`,
